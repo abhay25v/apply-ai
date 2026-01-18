@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.whl
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+agent.log
+
+# Environment files
+.env
+.env.local
+
+# OS/files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build/output
+build/
+dist/
+
+# DroidRun/MobileRun temp
+*.yaml.tmp
+*.tmp

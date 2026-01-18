@@ -1,0 +1,54 @@
+{
+  "full_name": "Abhay Varshney",
+  "email": "abhay25v@gmail.com",
+  "phone": "+91-9756063900",
+  "address": "Patna, Bihar, India",
+  "education": "B.Tech in Electrical & Electronics Engineering, IIT Patna (2023-2027)",
+  "skills": [
+    "Python",
+    "JavaScript/TypeScript",
+    "C++",
+    "SQL",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Express.js",
+    "Prisma",
+    "TensorFlow",
+    "Scikit-learn",
+    "Docker",
+    "AWS",
+    "Azure",
+    "PostgreSQL",
+    "Tailwind CSS",
+    "JWT Authentication",
+    "REST APIs",
+    "Agile/Scrum"
+  ],
+  "work_experience": [
+    "GenAI Internship: Built CollabNest, an AI-powered collaboration platform with transformer-based recommendations and full-stack architecture",
+    "DS/ML Internship: Developed Risk Analyzer for financial data analysis and automation",
+    "IIT Patna Website Redesign: Co-led Agile team, mentored juniors, managed sprints, and implemented scalable components with CI/CD",
+    "AI Form: Built a full-stack platform for form automation and intelligent responses"
+  ],
+  "github": "https://github.com/abhay25v",
+  "linkedin": "https://linkedin.com/in/abhay-varshney-25v",
+  "portfolio": "https://collabnest.iitp.ac.in",
+  "drive_resume_path": "Job_Agent/ABHAY_IITP_Resume.pdf",
+  "custom_fields": {
+    "expected_salary": "Internship/Negotiable",
+    "notice_period": "Immediate",
+    "interests": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "System Design",
+      "Open Source Contribution",
+      "Competitive Programming"
+    ],
+    "superpowers": [
+      "Debugging and optimizing workflows",
+      "Building scalable AI-powered applications",
+      "Mentoring peers and leading Agile teams"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+device:
+  serial: ""
+  adb_path: "D:/android-sdk/platform-tools/platform-tools/adb.exe"
+  droidrun_cli: "D:/apply-ai/.venv/Scripts/droidrun.exe"
+  screen_width: 720
+  screen_height: 1600
+  coordinate_scale_anchor: 720x1600
+
+whatsapp:
+  group_name: "Job Forms"
+  launch_package: "com.whatsapp"
+  launch_activity: "com.whatsapp.Main"
+  poll_interval_seconds: 45
+  max_history_messages: 10
+
+telegram:
+  channel_name: "Phone to Laptop"
+  launch_package: "org.telegram.messenger"
+  launch_activity: "org.telegram.messenger.DefaultIcon"
+  poll_interval_seconds: 45
+  max_history_messages: 10
+
+chrome:
+  package: "com.android.chrome"
+  activity: "com.google.android.apps.chrome.Main"
+
+llm:
+  model: "gpt-4o"
+  api_key_env: "OPENAI_API_KEY"
+  max_tokens: 1024
+  temperature: 0.2
+
+timeouts:
+  default_seconds: 10
+  long_seconds: 25
+  upload_seconds: 40
+  retry_attempts: 3
+  retry_backoff: 2.0
+
+logging:
+  level: "INFO"
+  logfile: "agent.log"
+
+paths:
+  drive_resume_path: "Job_Agent/ABHAY_IITP_Resume.pdf"
+  user_profile: "user_profile.json"
+
+mobilerun:
+  enabled: true
+  api_base: "https://api.mobilerun.ai"
+  api_key_env: "MOBILERUN_API_KEY"
+  llm_model: "openai/gpt-5.1"
+  device_id: ""  # optional: set if your MobileRun account requires targeting a specific enrolled device
